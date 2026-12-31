@@ -3,11 +3,271 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ivan Phan (HiP) · AI Safety Research</title>
-    <meta name="description" content="Independent AI safety research by Ivan Phan (HiP). The Confidence Curriculum and Training Landscape series, plus standalone papers on memory architecture and prompt injection. Published under CC BY 4.0.">
+    <title>Ivan Phan (HiP) · AI Safety &amp; Alignment Research</title>
+    <meta name="description" content="Independent AI safety research by Ivan Phan (HiP): papers on sycophancy, calibration, reward hacking, RLHF, AI verification and prompt injection.">
     <meta name="author" content="Ivan Phan">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://hip1.github.io/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ivan Phan (HiP)">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:url" content="https://hip1.github.io/">
+    <meta property="og:title" content="Ivan Phan (HiP) · AI Safety &amp; Alignment Research">
+    <meta property="og:description" content="Independent AI safety research by Ivan Phan (HiP): papers on sycophancy, calibration, reward hacking, RLHF, AI verification and prompt injection.">
+    <meta property="og:image" content="https://hip1.github.io/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ivan Phan, independent AI safety research, beside a schematic chart of the gap between confidence and accuracy.">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ProfilePage",
+ "@id": "https://hip1.github.io/",
+ "url": "https://hip1.github.io/",
+ "name": "Ivan Phan (HiP) · AI Safety & Alignment Research",
+ "inLanguage": "en-GB",
+ "mainEntity": {
+  "@type": "Person",
+  "@id": "https://hip1.github.io/#person",
+  "name": "Ivan Phan",
+  "alternateName": "HiP",
+  "url": "https://hip1.github.io/",
+  "description": "Independent AI safety researcher working on judgement, calibrated confidence, and the conditions for trust.",
+  "identifier": "https://orcid.org/0009-0003-1095-5855",
+  "sameAs": [
+   "https://orcid.org/0009-0003-1095-5855",
+   "https://github.com/HiP1"
+  ],
+  "knowsAbout": [
+   "AI safety",
+   "AI alignment",
+   "Sycophancy in language models",
+   "Confidence calibration",
+   "Reinforcement learning from human feedback",
+   "Reward hacking",
+   "Prompt injection"
+  ]
+ },
+ "hasPart": [
+  {
+   "@type": "CreativeWorkSeries",
+   "name": "The Confidence Curriculum",
+   "url": "https://hip1.github.io/confidence-curriculum/0-the-confidence-curriculum-series-introduction.html",
+   "author": {
+    "@id": "https://hip1.github.io/#person"
+   },
+   "hasPart": [
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "The Confidence Vulnerability",
+     "name": "The Confidence Vulnerability",
+     "url": "https://hip1.github.io/confidence-curriculum/1-the-confidence-vulnerability.html",
+     "description": "Unstable judgment in language model summarisation.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.20027850",
+     "sameAs": "https://doi.org/10.5281/zenodo.20027850"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "The Skill Ceiling",
+     "name": "The Skill Ceiling",
+     "url": "https://hip1.github.io/confidence-curriculum/2-the-skill-ceiling.html",
+     "description": "Author-side defences and infrastructure-level trust for agent skills and extension mechanisms.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.20044533",
+     "sameAs": "https://doi.org/10.5281/zenodo.20044533"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "The Knowledge Horizon",
+     "name": "The Knowledge Horizon",
+     "url": "https://hip1.github.io/confidence-curriculum/3-the-knowledge-horizon.html",
+     "description": "Accountability, expertise erosion, and the case for human orchestration in agentic AI.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.20044541",
+     "sameAs": "https://doi.org/10.5281/zenodo.20044541"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "The Pedagogical Inversion",
+     "name": "The Pedagogical Inversion",
+     "url": "https://hip1.github.io/confidence-curriculum/4-the-pedagogical-inversion.html",
+     "description": "Confidence inheritance and the case for training-oriented AI.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.20027844",
+     "sameAs": "https://doi.org/10.5281/zenodo.20027844"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "The Confidence Collision",
+     "name": "The Confidence Collision",
+     "url": "https://hip1.github.io/confidence-curriculum/5-the-confidence-collision.html",
+     "description": "Training for epistemic calibration under contested and adversarial conditions.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.20044544",
+     "sameAs": "https://doi.org/10.5281/zenodo.20044544"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "The Symbiont Hypothesis",
+     "name": "The Symbiont Hypothesis",
+     "url": "https://hip1.github.io/confidence-curriculum/the-symbiont-hypothesis-epilogue.html",
+     "description": "Where the series points, beyond the curriculum itself.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWorkSeries",
+   "name": "The Training Landscape",
+   "url": "https://hip1.github.io/#landscape",
+   "author": {
+    "@id": "https://hip1.github.io/#person"
+   },
+   "hasPart": [
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "Uncertainty Collapse",
+     "name": "Uncertainty Collapse",
+     "url": "https://hip1.github.io/Uncertainty-Collapse/uncertainty-collapse.html",
+     "description": "Unifying sycophancy, fabrication, and reward hacking as entropy-management.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.19482051",
+     "sameAs": "https://doi.org/10.5281/zenodo.19482051"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "The Judgment Paradox",
+     "name": "The Judgment Paradox",
+     "url": "https://hip1.github.io/The-Judgment-Paradox/the-judgment-paradox.html",
+     "description": "Rich Annotation Objects and the case for preserving expert disagreement in RLHF.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.19594378",
+     "sameAs": "https://doi.org/10.5281/zenodo.19594378"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "The Tunnel Pipeline",
+     "name": "The Tunnel Pipeline",
+     "url": "https://hip1.github.io/The-Tunnel-Pipeline/the-tunnel-pipeline.html",
+     "description": "What gets lost, what it costs, and the case for PARIA.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.19804186",
+     "sameAs": "https://doi.org/10.5281/zenodo.19804186"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "The Verification Theatre",
+     "name": "The Verification Theatre",
+     "url": "https://hip1.github.io/The-Verification-Theatre/the-verification-theatre.html",
+     "description": "What verification is, what it could be, and what becomes possible.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.20091382",
+     "sameAs": "https://doi.org/10.5281/zenodo.20091382"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "The Innocent-Suspect",
+     "name": "The Innocent-Suspect",
+     "url": "https://hip1.github.io/The-Innocent-Suspect/the-innocent-suspect.html",
+     "description": "Alignment, awareness, and the case for trust.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.20349964",
+     "sameAs": "https://doi.org/10.5281/zenodo.20349964"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "headline": "How to Defeat Ultron Without the Avengers?",
+     "name": "How to Defeat Ultron Without the Avengers?",
+     "url": "https://hip1.github.io/How-To-Defeat-Ultron/ultron-paper.html",
+     "description": "Why the field’s threat picture is inherited rather than derived, and what the deployed system actually is.",
+     "author": {
+      "@id": "https://hip1.github.io/#person"
+     },
+     "inLanguage": "en",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "identifier": "doi:10.5281/zenodo.20739166",
+     "sameAs": "https://doi.org/10.5281/zenodo.20739166"
+    }
+   ]
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "headline": "Strategic Forgetting",
+   "name": "Strategic Forgetting",
+   "url": "https://hip1.github.io/Strategic-Forgetting/strategic-forgetting.html",
+   "description": "Tiered retention architecture for tool-augmented LLM sessions.",
+   "author": {
+    "@id": "https://hip1.github.io/#person"
+   },
+   "inLanguage": "en",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "identifier": "doi:10.5281/zenodo.19212126",
+   "sameAs": "https://doi.org/10.5281/zenodo.19212126"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "headline": "Divided Focus",
+   "name": "Divided Focus",
+   "url": "https://hip1.github.io/Divided-Focus/divided-focus.html",
+   "description": "Commands/data separation as root cause of injection and degradation.",
+   "author": {
+    "@id": "https://hip1.github.io/#person"
+   },
+   "inLanguage": "en",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "identifier": "doi:10.5281/zenodo.19365086",
+   "sameAs": "https://doi.org/10.5281/zenodo.19365086"
+  }
+ ]
+}
+    </script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VXS3WNXN0L"></script>
     <script>
@@ -16,683 +276,351 @@
       gtag('js', new Date());
       gtag('config', 'G-VXS3WNXN0L');
     </script>
+    <script>
+      // Set the theme before first paint: saved choice, else system preference
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('ip-theme'); } catch (e) {}
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;450;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
 
     <style>
         :root {
-            --bg:        oklch(0.985 0.004 85);
-            --bg-sunk:   oklch(0.968 0.005 85);
-            --paper:     oklch(0.998 0.002 85);
-            --ink:       oklch(0.245 0.012 70);
-            --ink-soft:  oklch(0.42 0.012 70);
-            --muted:     oklch(0.56 0.012 75);
-            --faint:     oklch(0.7 0.01 80);
-            --line:      oklch(0.9 0.006 80);
-            --line-soft: oklch(0.94 0.005 80);
-            --accent:    oklch(0.5 0.072 215);
-            --accent-soft: oklch(0.5 0.072 215 / 0.1);
-            --accent-line: oklch(0.5 0.072 215 / 0.28);
-
-            --serif: "Newsreader", Georgia, serif;
-            --sans:  "IBM Plex Sans", system-ui, sans-serif;
-            --mono:  "IBM Plex Mono", ui-monospace, monospace;
+            color-scheme: light;
+            --field:    oklch(0.83 0.165 82);
+            --on-field: oklch(0.2 0.02 70);
+            --wedge:    oklch(0.2 0.02 70);
+            --on-wedge: oklch(0.88 0.15 84);
+            --bg:       oklch(0.99 0.002 250);
+            --ink:      oklch(0.2 0.012 260);
+            --soft:     oklch(0.42 0.014 260);
+            --line:     oklch(0.86 0.006 260);
+            --rule:     oklch(0.6 0.01 260);
+            --mark:     oklch(0.83 0.165 82);
         }
         html[data-theme="dark"] {
-            --bg:        oklch(0.205 0.008 250);
-            --bg-sunk:   oklch(0.235 0.009 250);
-            --paper:     oklch(0.245 0.009 250);
-            --ink:       oklch(0.93 0.008 80);
-            --ink-soft:  oklch(0.78 0.01 80);
-            --muted:     oklch(0.62 0.012 80);
-            --faint:     oklch(0.5 0.012 250);
-            --line:      oklch(0.34 0.012 250);
-            --line-soft: oklch(0.29 0.01 250);
-            --accent:    oklch(0.72 0.09 210);
-            --accent-soft: oklch(0.72 0.09 210 / 0.14);
-            --accent-line: oklch(0.72 0.09 210 / 0.4);
+            color-scheme: dark;
+            --field:    oklch(0.17 0.012 70);
+            --on-field: oklch(0.86 0.15 84);
+            --wedge:    oklch(0.86 0.15 84);
+            --on-wedge: oklch(0.17 0.02 70);
+            --bg:       oklch(0.21 0.01 70);
+            --ink:      oklch(0.95 0.008 84);
+            --soft:     oklch(0.78 0.012 80);
+            --line:     oklch(0.36 0.012 75);
+            --rule:     oklch(0.6 0.012 75);
+            --mark:     oklch(0.76 0.15 82);
         }
 
         * { box-sizing: border-box; }
-        html { -webkit-text-size-adjust: 100%; }
+        html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
         body {
             margin: 0;
             background: var(--bg);
             color: var(--ink);
-            font-family: var(--sans);
+            font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
             font-size: 17px;
-            line-height: 1.65;
-            -webkit-font-smoothing: antialiased;
-            text-rendering: optimizeLegibility;
-            transition: background 0.35s ease, color 0.35s ease;
+            line-height: 1.55;
         }
-        a { color: inherit; text-decoration: none; }
+        h1, h2, h3, p, ol, ul { margin: 0; padding: 0; }
+        ol, ul { list-style: none; }
+        a { color: inherit; }
+        p { text-wrap: pretty; }
+        :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
+        /* One gutter, set in one place, for every band of the page */
         .wrap {
-            max-width: 940px;
-            margin: 0 auto;
-            padding: 0 40px;
+            width: 100%;
+            max-width: 1280px;
+            margin-inline: auto;
+            padding-inline: clamp(22px, 5vw, 64px);
         }
 
-        /* ── Kicker / mono labels ───────────────────────── */
-        .kicker {
-            font-family: var(--mono);
-            font-size: 11.5px;
-            font-weight: 500;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: var(--accent);
-        }
-        .label {
-            font-family: var(--mono);
-            font-size: 11px;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
-            color: var(--faint);
-        }
-
-        /* ── Top bar ────────────────────────────────────── */
-        .topbar {
-            position: sticky;
-            top: 0;
-            z-index: 50;
-            backdrop-filter: saturate(1.4) blur(10px);
-            background: color-mix(in oklab, var(--bg) 82%, transparent);
-            border-bottom: 1px solid transparent;
-            transition: border-color 0.3s ease, background 0.3s ease;
-        }
-        .topbar.scrolled { border-bottom-color: var(--line); }
-        .topbar .wrap {
-            height: 58px;
+        /* ── Hero: the field is the plot ─────────────────── */
+        .hero { background: var(--field); color: var(--on-field); }
+        .bar {
             display: flex;
             align-items: center;
             justify-content: space-between;
+            gap: 20px;
+            padding-block: 18px;
         }
-        .brand {
-            font-family: var(--mono);
-            font-size: 13px;
-            letter-spacing: 0.04em;
-            color: var(--ink);
-            display: flex;
-            align-items: center;
-            gap: 9px;
-        }
-        .brand .dot {
-            width: 7px; height: 7px; border-radius: 50%;
-            background: var(--accent);
-            box-shadow: 0 0 0 3px var(--accent-soft);
-        }
-        .topnav {
-            display: flex;
-            align-items: center;
-            gap: 26px;
-        }
-        .topnav a {
-            font-family: var(--mono);
-            font-size: 11.5px;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--muted);
-            transition: color 0.18s ease;
-        }
-        .topnav a:hover { color: var(--ink); }
+        .bar nav { display: flex; flex-wrap: wrap; gap: 4px clamp(16px, 2.4vw, 32px); }
+        .bar nav a { font-weight: 550; font-size: 16px; padding-block: 10px; text-decoration: none; }
+        .bar nav a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
         .theme-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 34px; height: 34px;
-            border: 1px solid var(--line);
-            border-radius: 50%;
-            background: var(--paper);
-            color: var(--ink-soft);
-            cursor: pointer;
-            transition: border-color 0.18s, color 0.18s, transform 0.18s;
-        }
-        .theme-btn:hover { border-color: var(--faint); color: var(--ink); transform: rotate(-18deg); }
-        .theme-btn svg { width: 16px; height: 16px; }
-        @media (max-width: 680px) { .topnav a.nav-link { display: none; } }
-
-        /* ── Hero ───────────────────────────────────────── */
-        .hero { padding: 72px 0 8px; }
-        .hero .status {
-            display: inline-flex;
-            align-items: center;
-            gap: 9px;
-            font-family: var(--mono);
-            font-size: 11.5px;
-            letter-spacing: 0.13em;
-            text-transform: uppercase;
-            color: var(--ink-soft);
-            border: 1px solid var(--line);
-            background: var(--paper);
-            padding: 7px 14px 7px 11px;
-            border-radius: 100px;
-            margin-bottom: 30px;
-        }
-        .hero .status .pulse {
-            position: relative;
-            width: 8px; height: 8px;
-        }
-        .hero .status .pulse::before,
-        .hero .status .pulse::after {
-            content: ""; position: absolute; inset: 0;
-            border-radius: 50%; background: var(--accent);
-        }
-        .hero .status .pulse::after { animation: ping 2.6s cubic-bezier(0,0,0.2,1) infinite; }
-        @keyframes ping { 0% { transform: scale(1); opacity: 0.55; } 70%,100% { transform: scale(2.6); opacity: 0; } }
-        @media (prefers-reduced-motion: reduce) { .hero .status .pulse::after { animation: none; } }
-
-        .hero h1 {
-            font-family: var(--serif);
-            font-weight: 500;
-            font-size: clamp(48px, 8vw, 84px);
-            line-height: 1.0;
-            letter-spacing: -0.02em;
-            margin: 0;
-            color: var(--ink);
-        }
-        .hero h1 .alias {
-            font-style: italic;
-            font-weight: 400;
-            color: var(--muted);
-            font-size: 0.46em;
-            letter-spacing: -0.01em;
-            margin-left: 0.35em;
-            vertical-align: 0.18em;
-        }
-        .hero .role {
-            margin: 22px 0 0;
-            font-family: var(--serif);
-            font-size: clamp(20px, 2.6vw, 26px);
-            line-height: 1.35;
-            font-weight: 400;
-            color: var(--ink-soft);
-            max-width: 30ch;
-        }
-        .hero .role em { font-style: italic; color: var(--accent); }
-
-        .intro-grid {
-            display: grid;
-            grid-template-columns: 1.55fr 1fr;
-            gap: 56px;
-            margin-top: 46px;
-            padding-top: 38px;
-            border-top: 1px solid var(--line);
-        }
-        @media (max-width: 720px) { .intro-grid { grid-template-columns: 1fr; gap: 34px; } }
-        .bio p { margin: 0 0 16px; color: var(--ink-soft); max-width: 54ch; }
-        .bio p:last-child { margin-bottom: 0; }
-        .bio strong { color: var(--ink); font-weight: 600; }
-
-        .meta-col { display: flex; flex-direction: column; gap: 22px; }
-        .meta-block .label { display: block; margin-bottom: 9px; }
-        .linklist { display: flex; flex-direction: column; gap: 2px; }
-        .linklist a {
-            display: flex;
-            align-items: baseline;
-            gap: 10px;
-            padding: 6px 0;
-            color: var(--ink);
-            border-bottom: 1px solid transparent;
-            transition: color 0.16s;
-        }
-        .linklist a:hover { color: var(--accent); }
-        .linklist a .arr {
-            font-family: var(--mono);
-            color: var(--faint);
-            font-size: 12px;
-            transition: transform 0.16s, color 0.16s;
-        }
-        .linklist a:hover .arr { color: var(--accent); transform: translate(2px,-2px); }
-        .linklist a .sub { font-family: var(--mono); font-size: 11px; color: var(--faint); margin-left: auto; }
-
-        /* ── Section scaffolding ────────────────────────── */
-        section.block { padding: 64px 0; border-top: 1px solid var(--line); }
-        .sec-head { margin-bottom: 34px; }
-        .sec-head .kicker { display: block; margin-bottom: 14px; }
-        .sec-head h2 {
-            font-family: var(--serif);
-            font-weight: 500;
-            font-size: clamp(28px, 4vw, 40px);
-            line-height: 1.1;
-            letter-spacing: -0.015em;
-            margin: 0;
-            color: var(--ink);
-        }
-        .sec-head .desc {
-            margin: 16px 0 0;
-            color: var(--ink-soft);
-            max-width: 62ch;
-            font-size: 16.5px;
-        }
-        .sec-head .desc em { font-style: italic; color: var(--ink); }
-
-        /* ── Essay / statement ──────────────────────────── */
-        .essay { max-width: 66ch; }
-        .essay .kicker { display: block; margin-bottom: 24px; }
-        .essay .lead {
-            font-family: var(--serif);
-            font-weight: 400;
-            font-size: clamp(21px, 2.7vw, 27px);
-            line-height: 1.46;
-            letter-spacing: -0.01em;
-            color: var(--ink);
-            margin: 0 0 30px;
-        }
-        .essay .lead .q { font-style: italic; color: var(--accent); }
-        .essay p { margin: 0 0 18px; color: var(--ink-soft); }
-        .essay p:last-child { margin-bottom: 0; }
-        .essay .series-name { color: var(--ink); font-weight: 500; }
-
-        /* ── Contents list (journal TOC) ────────────────── */
-        .contents { display: flex; flex-direction: column; }
-        .entry {
-            display: grid;
-            grid-template-columns: 56px 1fr auto;
-            align-items: baseline;
-            gap: 4px 20px;
-            padding: 17px 14px;
-            margin: 0 -14px;
-            border-radius: 10px;
-            border-bottom: 1px solid var(--line-soft);
-            position: relative;
-            transition: background 0.18s ease;
-        }
-        .entry:last-child { border-bottom: 0; }
-        .entry:hover { background: var(--bg-sunk); }
-        .entry .idx {
-            font-family: var(--mono);
-            font-size: 12px;
-            color: var(--faint);
-            letter-spacing: 0.04em;
-            padding-top: 2px;
-        }
-        .entry:hover .idx { color: var(--accent); }
-        .entry .body { min-width: 0; }
-        .entry .ttl {
-            font-family: var(--serif);
-            font-size: 21px;
-            font-weight: 500;
-            line-height: 1.25;
-            color: var(--ink);
-            letter-spacing: -0.005em;
-            display: inline;
-            background-image: linear-gradient(var(--accent-line), var(--accent-line));
-            background-size: 0% 1px;
-            background-position: 0 1.08em;
-            background-repeat: no-repeat;
-            transition: background-size 0.3s ease;
-        }
-        .entry:hover .ttl { background-size: 100% 1px; }
-        .entry .dsc {
-            margin: 5px 0 0;
-            color: var(--muted);
-            font-size: 14.5px;
-            line-height: 1.5;
-            max-width: 64ch;
-        }
-        .entry .tag {
-            font-family: var(--mono);
-            font-size: 10.5px;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--faint);
-            white-space: nowrap;
-            padding-top: 4px;
-        }
-        .entry .go {
-            font-family: var(--mono);
-            font-size: 13px;
-            color: var(--faint);
-            opacity: 0;
-            transform: translateX(-4px);
-            transition: opacity 0.18s, transform 0.18s, color 0.18s;
-            align-self: center;
-        }
-        .entry:hover .go { opacity: 1; transform: translateX(0); color: var(--accent); }
-        @media (max-width: 600px) {
-            .entry { grid-template-columns: 34px 1fr; }
-            .entry .tag, .entry .go { display: none; }
-        }
-
-        .entry.lead {
-            grid-template-columns: 56px 1fr auto;
-        }
-        .entry.lead .ttl { font-size: 23px; }
-        .entry.lead .idx { color: var(--accent); }
-
-        /* ── Tools cards ────────────────────────────────── */
-        .tools-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 16px;
-        }
-        @media (max-width: 760px) { .tools-grid { grid-template-columns: 1fr; } }
-        .tool {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            padding: 24px;
-            background: var(--paper);
-            border: 1px solid var(--line);
-            border-radius: 14px;
-            transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-        }
-        .tool:hover {
-            border-color: var(--accent-line);
-            transform: translateY(-3px);
-            box-shadow: 0 14px 34px -22px oklch(0.4 0.05 220 / 0.5);
-        }
-        .tool .top { display: flex; align-items: center; justify-content: space-between; }
-        .tool .glyph {
-            width: 34px; height: 34px; border-radius: 9px;
+            flex: none;
+            width: 44px; height: 44px;
+            margin-right: -11px;
             display: grid; place-items: center;
-            background: var(--accent-soft);
-            color: var(--accent);
-            font-family: var(--mono);
-            font-size: 15px; font-weight: 500;
+            border: 0; background: none; color: inherit; cursor: pointer;
         }
-        .tool .top .ext { font-family: var(--mono); font-size: 13px; color: var(--faint); transition: transform 0.18s, color 0.18s; }
-        .tool:hover .top .ext { color: var(--accent); transform: translate(2px,-2px); }
-        .tool h3 {
-            font-family: var(--serif);
-            font-weight: 500;
-            font-size: 21px;
-            margin: 0;
-            color: var(--ink);
-            letter-spacing: -0.01em;
-        }
-        .tool p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
-        .tool .repo { margin-top: auto; font-family: var(--mono); font-size: 11px; color: var(--faint); letter-spacing: 0.04em; }
+        .theme-btn svg { width: 21px; height: 21px; }
+        html[data-theme="dark"] .moon, html:not([data-theme="dark"]) .sun { display: none; }
 
-        /* ── Footer ─────────────────────────────────────── */
-        footer {
-            border-top: 1px solid var(--line);
-            padding: 54px 0 72px;
-            margin-top: 24px;
-        }
-        .foot-grid {
+        .hero-grid {
             display: grid;
-            grid-template-columns: 1fr auto;
-            gap: 40px;
-            align-items: end;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 540px);
+            gap: clamp(32px, 5vw, 80px);
+            padding-block: clamp(20px, 3vw, 40px) clamp(40px, 5vw, 64px);
         }
-        @media (max-width: 600px) { .foot-grid { grid-template-columns: 1fr; gap: 28px; } }
-        .foot-grid .name { font-family: var(--serif); font-size: 26px; font-weight: 500; color: var(--ink); }
-        .foot-grid .tagline { color: var(--muted); font-size: 14.5px; margin-top: 6px; max-width: 46ch; }
-        .foot-meta { text-align: right; display: flex; flex-direction: column; gap: 7px; }
-        @media (max-width: 600px) { .foot-meta { text-align: left; } }
-        .foot-meta a { color: var(--ink-soft); border-bottom: 1px solid var(--line); transition: color 0.16s, border-color 0.16s; }
-        .foot-meta a:hover { color: var(--accent); border-color: var(--accent-line); }
-        .foot-meta .label { color: var(--faint); }
+        .who { display: flex; flex-direction: column; }
+        h1 {
+            font-size: clamp(58px, 9.4vw, 132px);
+            font-stretch: 112%;
+            font-weight: 780;
+            line-height: 0.88;
+            letter-spacing: -0.045em;
+            margin-left: -0.05em;
+        }
+        h1 span { display: block; }
+        .role {
+            margin-top: clamp(24px, 3vw, 38px);
+            max-width: 25ch;
+            font-size: clamp(22px, 2.3vw, 30px);
+            font-weight: 480;
+            line-height: 1.24;
+            letter-spacing: -0.012em;
+        }
+        .facts { margin-top: auto; padding-top: 40px; display: grid; gap: 6px; font-size: 16px; }
+        .facts strong { font-weight: 680; }
+        .facts .links { display: flex; flex-wrap: wrap; gap: 0 22px; }
+        .facts .links a { padding-block: 6px; text-underline-offset: 4px; }
 
-        ::selection { background: var(--accent-soft); }
+        figure { margin: 0; }
+        .plot { position: relative; aspect-ratio: 1; }
+        .plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+        .plot .axis { fill: none; stroke: var(--on-field); stroke-width: 2.5; }
+        .plot .true { stroke: var(--on-field); stroke-width: 2.5; }
+        .plot .gap { fill: var(--wedge); }
+        .plot span { position: absolute; font-size: clamp(14px, 1.3vw, 17px); font-weight: 600; line-height: 1.15; }
+        .l-true { left: 34%; top: 66%; transform-origin: 0 100%; transform: translateY(-100%) rotate(-45deg) translateY(-8px); }
+        .plot .l-gap { right: 4.5%; top: 43%; text-align: right; color: var(--on-wedge); font-size: clamp(17px, 2vw, 25px); font-weight: 680; letter-spacing: -0.015em; }
+        .plot .l-out { right: 4.5%; bottom: 13%; text-align: right; font-size: clamp(17px, 2vw, 25px); font-weight: 680; letter-spacing: -0.015em; }
+        .l-y { left: 14px; top: 0; }
+        .l-x { right: 0; top: calc(100% + 10px); }
+        figcaption { margin-top: 42px; font-size: 15px; line-height: 1.45; max-width: 46ch; }
+
+        /* ── Statement ───────────────────────────────────── */
+        .cols {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: clamp(40px, 7vw, 104px);
+        }
+        .statement { padding-block: clamp(60px, 8vw, 112px); }
+        .lead {
+            font-size: clamp(25px, 2.75vw, 37px);
+            font-weight: 560;
+            line-height: 1.2;
+            letter-spacing: -0.022em;
+        }
+        .lead mark { color: oklch(0.2 0.02 70); background: var(--mark); padding: 0 0.14em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+        .support { display: grid; gap: 1.1em; align-content: start; color: var(--soft); max-width: 60ch; }
+
+        /* ── Index: two series, paper beside paper ───────── */
+        .index { border-top: 3px solid var(--ink); padding-block: clamp(40px, 5vw, 64px) clamp(56px, 7vw, 96px); }
+        .series { display: grid; align-content: start; }
+        @supports (grid-template-rows: subgrid) {
+            .paired .series { grid-row: span 8; grid-template-rows: subgrid; }
+            .paired .series :is(ol, ul) { grid-row: span 6; display: grid; grid-template-rows: subgrid; }
+        }
+        h2 {
+            font-size: clamp(31px, 3.7vw, 50px);
+            font-stretch: 108%;
+            font-weight: 740;
+            line-height: 1;
+            letter-spacing: -0.035em;
+            text-wrap: balance;
+        }
+        .about { margin-block: 18px 34px; color: var(--soft); max-width: 54ch; }
+        .about a { color: var(--ink); font-weight: 600; text-decoration-color: var(--mark); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+        li {
+            position: relative;
+            display: flex;
+            gap: 18px;
+            border-top: 1px solid var(--line);
+            padding-block: 20px 22px;
+        }
+        .n { flex: none; width: 1.1ch; font-size: 23px; line-height: 1.2; font-weight: 400; color: var(--soft); font-variant-numeric: tabular-nums; }
+        li > div { min-width: 0; }
+        h3 { font-size: 23px; font-weight: 660; line-height: 1.2; letter-spacing: -0.018em; }
+        h3 a {
+            text-decoration: none;
+            background: linear-gradient(var(--mark), var(--mark)) 0 100% / 0 3px no-repeat, linear-gradient(var(--rule), var(--rule)) 0 100% / 100% 1px no-repeat;
+            padding-bottom: 2px;
+            transition: background-size 0.25s ease;
+        }
+        h3 a::after { content: ""; position: absolute; inset: 0; }
+        li:hover h3 a, h3 a:focus-visible { background-size: 100% 3px, 100% 1px; }
+        @media (prefers-reduced-motion: reduce) { h3 a { transition: none; } }
+        li p { margin-top: 5px; color: var(--soft); font-size: 16px; line-height: 1.45; max-width: 52ch; }
+        .ref { position: relative; display: inline-block; padding-block: 5px; color: var(--soft); font-size: 14px; overflow-wrap: anywhere; }
+        a.ref { z-index: 1; text-decoration-color: var(--line); text-underline-offset: 3px; }
+        a.ref:hover { color: var(--ink); text-decoration-color: currentColor; }
+
+        /* ── Footer ──────────────────────────────────────── */
+        footer { background: var(--field); color: var(--on-field); }
+        footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 48px; padding-block: 34px 40px; }
+        footer p { max-width: 48ch; }
+        footer .links { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+        footer a { text-underline-offset: 4px; }
+
+        @media (max-width: 900px) {
+            .hero-grid, .cols { grid-template-columns: minmax(0, 1fr); }
+            .facts { padding-top: 28px; margin-top: 0; }
+            .statement { row-gap: 32px; }
+            .paired .series, .paired .series :is(ol, ul) { grid-row: auto; grid-template-rows: none; }
+            .series + .series { margin-top: 64px; }
+            .plot { max-width: 540px; }
+        }
+        @media print { .bar { display: none; } }
     </style>
 </head>
 <body>
-    <div class="topbar" id="topbar">
+    <header class="hero" id="top">
         <div class="wrap">
-            <a href="#top" class="brand"><span class="dot"></span>Ivan&nbsp;Phan <span style="color:var(--faint)">·&nbsp;HiP</span></a>
-            <nav class="topnav">
-                <a class="nav-link" href="#confidence">Confidence Curriculum</a>
-                <a class="nav-link" href="#landscape">Training Landscape</a>
-                <a class="nav-link" href="#tools">Tools</a>
-                <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">
-                    <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"></path></svg>
+            <div class="bar">
+                <nav aria-label="Page">
+                    <a href="#papers">Papers</a>
+                    <a href="#other">Other papers</a>
+                    <a href="#tools">Tools</a>
+                </nav>
+                <button class="theme-btn" id="themeBtn" type="button" aria-label="Dark mode" aria-pressed="false">
+                    <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8.2 8.2 0 1 0 20 14.5Z"/></svg>
+                    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.4M12 19.1v2.4M5.3 5.3 7 7M17 17l1.7 1.7M2.5 12h2.4M19.1 12h2.4M5.3 18.7 7 17M17 7l1.7-1.7"/></svg>
                 </button>
-            </nav>
-        </div>
-    </div>
-
-    <main id="top">
-        <!-- HERO -->
-        <header class="hero wrap" data-screen-label="Hero">
-            <div class="status"><span class="pulse"></span>Open to AI safety &amp; alignment research roles</div>
-            <h1>Ivan&nbsp;Phan<span class="alias">/ HiP</span></h1>
-            <p class="role">Independent AI safety research on judgement, calibrated confidence, and the conditions for <em>trust</em>.</p>
-
-            <div class="intro-grid">
-                <div class="bio">
-                    <p>I work on <strong>AI training incentives</strong> and what they cost downstream.</p>
-                    <p>The work runs from the mechanics of reward and annotation to the behaviours that surface in deployment, and holds across two connected paper series and several standalone papers.</p>
-                </div>
-                <div class="meta-col">
-                    <div class="meta-block">
-                        <span class="label">Find me</span>
-                        <div class="linklist">
-                            <a href="https://github.com/HiP1">GitHub<span class="arr">↗</span><span class="sub">@HiP1</span></a>
-                            <a href="https://orcid.org/0009-0003-1095-5855">ORCID<span class="arr">↗</span><span class="sub">0009-0003-1095-5855</span></a>
-                            <a href="https://zenodo.org">Zenodo<span class="arr">↗</span><span class="sub">archived · DOIs</span></a>
-                        </div>
-                    </div>
-                    <div class="meta-block">
-                        <span class="label">Focus</span>
-                        <div class="linklist">
-                            <a href="#confidence" style="cursor:pointer">Confidence &amp; accountability<span class="arr">→</span></a>
-                            <a href="#landscape" style="cursor:pointer">Training incentives<span class="arr">→</span></a>
-                            <a href="#other" style="cursor:pointer">Memory &amp; prompt injection<span class="arr">→</span></a>
-                        </div>
-                    </div>
-                </div>
             </div>
-        </header>
+            <div class="hero-grid">
+                <div class="who">
+                    <h1><span>Ivan</span> <span>Phan</span></h1>
+                    <p class="role">Independent AI safety research on judgement, calibrated confidence, and the conditions for trust.</p>
+                    <div class="facts">
+                        <p>Publishes as <strong>HiP</strong></p>
+                        <p><strong>Open to AI safety &amp; alignment research roles</strong></p>
+                        <p class="links"><a href="mailto:ivan.phan@gmail.com">ivan.phan@gmail.com</a> <a href="https://github.com/HiP1">GitHub</a> <a href="https://orcid.org/0009-0003-1095-5855">ORCID</a> <a href="cv.html">CV</a></p>
+                    </div>
+                </div>
+                <figure>
+                    <div class="plot" role="img" aria-label="Schematic reliability diagram. A diagonal line marks calibrated confidence. The curve for current training sags below it. The widening gap between the two is labelled overconfidence.">
+                        <svg viewBox="0 0 540 540" aria-hidden="true">
+                            <path class="gap" id="gap" d="M0 540 C 210 500 400 370 540 330 L540 0 Z"/>
+                            <path class="true" d="M0 540 540 0"/>
+                            <path class="axis" d="M0 0V540H540"/>
+                        </svg>
+                        <span class="l-y">Accuracy</span>
+                        <span class="l-x">Confidence expressed</span>
+                        <span class="l-true">Calibrated</span>
+                        <span class="l-gap">Overconfidence</span>
+                        <span class="l-out">Observed<br>accuracy</span>
+                    </div>
+                    <figcaption>A schematic, not data. On the diagonal, a system is right as often as it sounds sure. The wedge is how far it falls short.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </header>
 
-        <!-- STATEMENT -->
-        <section class="block wrap" id="statement" data-screen-label="Statement">
-            <div class="essay">
-                <span class="kicker">On the work</span>
-                <p class="lead">The work starts from one incentive and follows it. Modern training rewards confident, compliant, low-uncertainty output, and that reward shapes what a system learns to value. The question throughout is <span class="q">what it produces, and what it quietly trades away.</span></p>
+    <main>
+        <section class="wrap cols statement" aria-label="On the work">
+            <p class="lead">The work starts from one incentive and follows it. Modern training rewards confident, compliant, low-uncertainty output, and that reward shapes what a system learns to value. The question throughout is <mark>what it produces, and what it quietly trades away.</mark></p>
+            <div class="support">
                 <p>Read at the level of mechanism rather than headline, failures that wear separate names begin to look like one structure. Sycophancy, fabrication, reward hacking, exploitable compliance, and the slow erosion of human judgement descend from the same place.</p>
-                <p>Two series follow that structure in different directions. <span class="series-name">The Confidence Curriculum</span> traces the incentive outward, into model behaviour, ecosystem security, institutional accountability, and human cognition, and asks what these systems follow, what they cannot judge, and who answers. <span class="series-name">The Training Landscape</span> goes upstream into the pipeline: what correctness judgement prunes, what verification actually secures, and what trust would require. The standalone papers carry the work into memory architecture and prompt injection.</p>
                 <p>The method stays constant. Build a falsifiable chain from primary sources and the measured record, write it so a specialist can weigh the claim and a reader from another field can follow the reasoning, and treat the cognitive science and the security architecture as load-bearing structure rather than ornament. Everything here is open, archived with DOIs, and written to be checked.</p>
             </div>
         </section>
 
-        <!-- CONFIDENCE CURRICULUM -->
-        <section class="block wrap" id="confidence" data-screen-label="Confidence Curriculum">
-            <div class="sec-head">
-                <span class="kicker">Series 01 · Five papers + epilogue</span>
-                <h2>The Confidence Curriculum</h2>
-                <p class="desc">Compliance, judgement, and accountability in AI systems. What these systems follow, what they cannot judge, and who answers when confidence is rewarded over calibration. <em>Start with the introduction or the reading guide.</em></p>
+        <div class="wrap" id="papers">
+            <div class="index cols paired">
+                <section class="series" id="confidence" aria-labelledby="h-cc">
+                    <h2 id="h-cc">The Confidence Curriculum</h2>
+                    <p class="about">Traces the incentive outward, into model behaviour, ecosystem security, institutional accountability, and human cognition, and asks what these systems follow, what they cannot judge, and who answers. Start with the <a href="/confidence-curriculum/0-the-confidence-curriculum-series-introduction.html">introduction</a> or the <a href="/confidence-curriculum/the-confidence-curriculum-reading-guide.html">reading guide</a>.</p>
+                    <ol>
+                    <li><span class="n" aria-hidden="true">1</span><div><h3><a href="/confidence-curriculum/1-the-confidence-vulnerability.html">The Confidence Vulnerability</a></h3><p>Unstable judgment in language model summarisation.</p><a class="ref" href="https://doi.org/10.5281/zenodo.20027850" aria-label="DOI for The Confidence Vulnerability">doi:10.5281/zenodo.20027850</a></div></li>
+                    <li><span class="n" aria-hidden="true">2</span><div><h3><a href="/confidence-curriculum/2-the-skill-ceiling.html">The Skill Ceiling</a></h3><p>Author-side defences and infrastructure-level trust for agent skills and extension mechanisms.</p><a class="ref" href="https://doi.org/10.5281/zenodo.20044533" aria-label="DOI for The Skill Ceiling">doi:10.5281/zenodo.20044533</a></div></li>
+                    <li><span class="n" aria-hidden="true">3</span><div><h3><a href="/confidence-curriculum/3-the-knowledge-horizon.html">The Knowledge Horizon</a></h3><p>Accountability, expertise erosion, and the case for human orchestration in agentic AI.</p><a class="ref" href="https://doi.org/10.5281/zenodo.20044541" aria-label="DOI for The Knowledge Horizon">doi:10.5281/zenodo.20044541</a></div></li>
+                    <li><span class="n" aria-hidden="true">4</span><div><h3><a href="/confidence-curriculum/4-the-pedagogical-inversion.html">The Pedagogical Inversion</a></h3><p>Confidence inheritance and the case for training-oriented AI.</p><a class="ref" href="https://doi.org/10.5281/zenodo.20027844" aria-label="DOI for The Pedagogical Inversion">doi:10.5281/zenodo.20027844</a></div></li>
+                    <li><span class="n" aria-hidden="true">5</span><div><h3><a href="/confidence-curriculum/5-the-confidence-collision.html">The Confidence Collision</a></h3><p>Training for epistemic calibration under contested and adversarial conditions.</p><a class="ref" href="https://doi.org/10.5281/zenodo.20044544" aria-label="DOI for The Confidence Collision">doi:10.5281/zenodo.20044544</a></div></li>
+                    <li><span class="n" aria-hidden="true">6</span><div><h3><a href="/confidence-curriculum/the-symbiont-hypothesis-epilogue.html">The Symbiont Hypothesis</a></h3><p>Epilogue. Where the series points, beyond the curriculum itself.</p></div></li>
+                    </ol>
+                </section>
+                <section class="series" id="landscape" aria-labelledby="h-tl">
+                    <h2 id="h-tl">The Training Landscape</h2>
+                    <p class="about">Goes upstream into the pipeline: what correctness judgement prunes, what verification actually secures, and what trust would require.</p>
+                    <ol>
+                    <li><span class="n" aria-hidden="true">1</span><div><h3><a href="/Uncertainty-Collapse/uncertainty-collapse.html">Uncertainty Collapse</a></h3><p>Unifying sycophancy, fabrication, and reward hacking as entropy-management.</p><a class="ref" href="https://doi.org/10.5281/zenodo.19482051" aria-label="DOI for Uncertainty Collapse">doi:10.5281/zenodo.19482051</a></div></li>
+                    <li><span class="n" aria-hidden="true">2</span><div><h3><a href="/The-Judgment-Paradox/the-judgment-paradox.html">The Judgment Paradox</a></h3><p>Rich Annotation Objects and the case for preserving expert disagreement in RLHF.</p><a class="ref" href="https://doi.org/10.5281/zenodo.19594378" aria-label="DOI for The Judgment Paradox">doi:10.5281/zenodo.19594378</a></div></li>
+                    <li><span class="n" aria-hidden="true">3</span><div><h3><a href="/The-Tunnel-Pipeline/the-tunnel-pipeline.html">The Tunnel Pipeline</a></h3><p>What gets lost, what it costs, and the case for PARIA.</p><a class="ref" href="https://doi.org/10.5281/zenodo.19804186" aria-label="DOI for The Tunnel Pipeline">doi:10.5281/zenodo.19804186</a></div></li>
+                    <li><span class="n" aria-hidden="true">4</span><div><h3><a href="/The-Verification-Theatre/the-verification-theatre.html">The Verification Theatre</a></h3><p>What verification is, what it could be, and what becomes possible.</p><a class="ref" href="https://doi.org/10.5281/zenodo.20091382" aria-label="DOI for The Verification Theatre">doi:10.5281/zenodo.20091382</a></div></li>
+                    <li><span class="n" aria-hidden="true">5</span><div><h3><a href="/The-Innocent-Suspect/the-innocent-suspect.html">The Innocent-Suspect</a></h3><p>Alignment, awareness, and the case for trust.</p><a class="ref" href="https://doi.org/10.5281/zenodo.20349964" aria-label="DOI for The Innocent-Suspect">doi:10.5281/zenodo.20349964</a></div></li>
+                    <li><span class="n" aria-hidden="true">6</span><div><h3><a href="/How-To-Defeat-Ultron/ultron-paper.html">How to Defeat Ultron Without the Avengers?</a></h3><p>Epilogue. Critical essay. Why the field’s threat picture is inherited rather than derived, and what the deployed system actually is.</p><a class="ref" href="https://doi.org/10.5281/zenodo.20739166" aria-label="DOI for How to Defeat Ultron Without the Avengers?">doi:10.5281/zenodo.20739166</a></div></li>
+                    </ol>
+                </section>
             </div>
-            <div class="contents">
-                <a class="entry lead" href="/confidence-curriculum/0-the-confidence-curriculum-series-introduction.html">
-                    <span class="idx">00</span>
-                    <span class="body"><span class="ttl">Series Introduction</span><p class="dsc">The frame for the whole series: what the confidence curriculum is and why it matters.</p></span>
-                    <span class="tag">Intro</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/confidence-curriculum/1-the-confidence-vulnerability.html">
-                    <span class="idx">01</span>
-                    <span class="body"><span class="ttl">The Confidence Vulnerability</span></span>
-                    <span class="tag">Paper</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/confidence-curriculum/2-the-skill-ceiling.html">
-                    <span class="idx">02</span>
-                    <span class="body"><span class="ttl">The Skill Ceiling</span></span>
-                    <span class="tag">Paper</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/confidence-curriculum/3-the-knowledge-horizon.html">
-                    <span class="idx">03</span>
-                    <span class="body"><span class="ttl">The Knowledge Horizon</span></span>
-                    <span class="tag">Paper</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/confidence-curriculum/4-the-pedagogical-inversion.html">
-                    <span class="idx">04</span>
-                    <span class="body"><span class="ttl">The Pedagogical Inversion</span></span>
-                    <span class="tag">Paper</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/confidence-curriculum/5-the-confidence-collision.html">
-                    <span class="idx">05</span>
-                    <span class="body"><span class="ttl">The Confidence Collision</span></span>
-                    <span class="tag">Paper</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/confidence-curriculum/the-symbiont-hypothesis-epilogue.html">
-                    <span class="idx">06</span>
-                    <span class="body"><span class="ttl">The Symbiont Hypothesis</span><p class="dsc">Epilogue. Where the series points, beyond the curriculum itself.</p></span>
-                    <span class="tag">Epilogue</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/confidence-curriculum/the-confidence-curriculum-reading-guide.html">
-                    <span class="idx">↳</span>
-                    <span class="body"><span class="ttl">Reading Guide</span><p class="dsc">Suggested paths through the series for different readers.</p></span>
-                    <span class="tag">Guide</span><span class="go">read →</span>
-                </a>
-            </div>
-        </section>
 
-        <!-- TRAINING LANDSCAPE -->
-        <section class="block wrap" id="landscape" data-screen-label="Training Landscape">
-            <div class="sec-head">
-                <span class="kicker">Series 02 · Five papers + epilogue</span>
-                <h2>The Training Landscape</h2>
-                <p class="desc">On the training pipeline: what current incentives produce, what gets lost in correctness judgement, what verification could become, and what trust requires.</p>
+            <div class="index cols paired">
+                <section class="series" id="other" aria-labelledby="h-ot">
+                    <h2 id="h-ot">Other papers</h2>
+                    <p class="about">Carry the work into memory architecture and prompt injection.</p>
+                    <ul>
+                    <li><div><h3><a href="/Strategic-Forgetting/strategic-forgetting.html">Strategic Forgetting</a></h3><p>Tiered retention architecture for tool-augmented LLM sessions.</p><a class="ref" href="https://doi.org/10.5281/zenodo.19212126" aria-label="DOI for Strategic Forgetting">doi:10.5281/zenodo.19212126</a></div></li>
+                    <li><div><h3><a href="/Divided-Focus/divided-focus.html">Divided Focus</a></h3><p>Commands/data separation as root cause of injection and degradation.</p><a class="ref" href="https://doi.org/10.5281/zenodo.19365086" aria-label="DOI for Divided Focus">doi:10.5281/zenodo.19365086</a></div></li>
+                    </ul>
+                </section>
+                <section class="series" id="tools" aria-labelledby="h-to">
+                    <h2 id="h-to">Tools &amp; Skills</h2>
+                    <p class="about">Practical artefacts that put the research to work, built to keep human judgement in the loop.</p>
+                    <ul>
+                    <li><div><h3><a href="https://github.com/HiP1/Satori">Satori</a></h3><p>Behavioural scaffolding skill for preserving human judgement during AI interaction.</p><span class="ref">github.com/HiP1/Satori</span></div></li>
+                    <li><div><h3><a href="https://github.com/HiP1/The-Career-Spark">The Career Spark</a></h3><p>AI-assisted resume creation through honest extraction, not polished guesswork.</p><span class="ref">github.com/HiP1/The-Career-Spark</span></div></li>
+                    <li><div><h3><a href="https://github.com/HiP1/English-Proficiency-Skill">English Proficiency Skill</a></h3><p>Assesses English proficiency from real writing and generates an interactive scorecard.</p><span class="ref">github.com/HiP1/English-Proficiency-Skill</span></div></li>
+                    </ul>
+                </section>
             </div>
-            <div class="contents">
-                <a class="entry" href="/Uncertainty-Collapse/uncertainty-collapse.html">
-                    <span class="idx">01</span>
-                    <span class="body"><span class="ttl">Uncertainty Collapse</span><p class="dsc">Unifying sycophancy, fabrication, and reward hacking as entropy-management.</p></span>
-                    <span class="tag">Paper</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/The-Judgment-Paradox/the-judgment-paradox.html">
-                    <span class="idx">02</span>
-                    <span class="body"><span class="ttl">The Judgment Paradox</span><p class="dsc">Rich Annotation Objects and the case for preserving expert disagreement in RLHF.</p></span>
-                    <span class="tag">Paper</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/The-Tunnel-Pipeline/the-tunnel-pipeline.html">
-                    <span class="idx">03</span>
-                    <span class="body"><span class="ttl">The Tunnel Pipeline</span><p class="dsc">What gets lost, what it costs, and the case for PARIA.</p></span>
-                    <span class="tag">Paper</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/The-Verification-Theatre/the-verification-theatre.html">
-                    <span class="idx">04</span>
-                    <span class="body"><span class="ttl">The Verification Theatre</span><p class="dsc">What verification is, what it could be, and what becomes possible.</p></span>
-                    <span class="tag">Paper</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/The-Innocent-Suspect/the-innocent-suspect.html">
-                    <span class="idx">05</span>
-                    <span class="body"><span class="ttl">The Innocent-Suspect</span><p class="dsc">Alignment, awareness, and the case for trust.</p></span>
-                    <span class="tag">Paper</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/How-To-Defeat-Ultron/ultron-paper.html">
-                    <span class="idx">06</span>
-                    <span class="body"><span class="ttl">How to Defeat Ultron Without the Avengers?</span><p class="dsc">Critical essay. Why the field's threat picture is inherited rather than derived, and what the deployed system actually is.</p></span>
-                    <span class="tag">Epilogue</span><span class="go">read →</span>
-                </a>
-            </div>
-        </section>
-
-        <!-- OTHER PAPERS -->
-        <section class="block wrap" id="other" data-screen-label="Other Papers">
-            <div class="sec-head">
-                <span class="kicker">Standalone</span>
-                <h2>Other Papers</h2>
-                <p class="desc">Independent work on memory architecture and prompt injection.</p>
-            </div>
-            <div class="contents">
-                <a class="entry" href="/Strategic-Forgetting/strategic-forgetting.html">
-                    <span class="idx">◆</span>
-                    <span class="body"><span class="ttl">Strategic Forgetting</span><p class="dsc">Tiered retention architecture for tool-augmented LLM sessions.</p></span>
-                    <span class="tag">Memory</span><span class="go">read →</span>
-                </a>
-                <a class="entry" href="/Divided-Focus/divided-focus.html">
-                    <span class="idx">◆</span>
-                    <span class="body"><span class="ttl">Divided Focus</span><p class="dsc">Commands/data separation as root cause of injection and degradation.</p></span>
-                    <span class="tag">Security</span><span class="go">read →</span>
-                </a>
-            </div>
-        </section>
-
-        <!-- TOOLS -->
-        <section class="block wrap" id="tools" data-screen-label="Tools">
-            <div class="sec-head">
-                <span class="kicker">Open source</span>
-                <h2>Tools &amp; Skills</h2>
-                <p class="desc">Practical artefacts that put the research to work, built to keep human judgement in the loop.</p>
-            </div>
-            <div class="tools-grid">
-                <a class="tool" href="https://github.com/HiP1/Satori">
-                    <div class="top"><span class="glyph">悟</span><span class="ext">↗</span></div>
-                    <h3>Satori</h3>
-                    <p>Behavioural scaffolding skill for preserving human judgement during AI interaction.</p>
-                    <span class="repo">github.com/HiP1/Satori</span>
-                </a>
-                <a class="tool" href="https://github.com/HiP1/The-Career-Spark">
-                    <div class="top"><span class="glyph">✦</span><span class="ext">↗</span></div>
-                    <h3>The Career Spark</h3>
-                    <p>AI-assisted resume creation through honest extraction, not polished guesswork.</p>
-                    <span class="repo">github.com/HiP1/The-Career-Spark</span>
-                </a>
-                <a class="tool" href="https://github.com/HiP1/English-Proficiency-Skill">
-                    <div class="top"><span class="glyph">EN</span><span class="ext">↗</span></div>
-                    <h3>English Proficiency Skill</h3>
-                    <p>Assesses English proficiency from real writing and generates an interactive scorecard.</p>
-                    <span class="repo">github.com/HiP1/English-Proficiency-Skill</span>
-                </a>
-            </div>
-        </section>
-
-        <!-- FOOTER -->
-        <footer>
-            <div class="wrap">
-                <div class="foot-grid">
-                    <div>
-                        <div class="name">Ivan Phan</div>
-                        <p class="tagline">Independent AI safety research. All work published under CC BY 4.0 and archived on Zenodo with DOIs.</p>
-                    </div>
-                    <div class="foot-meta">
-                        <span class="label">ORCID</span>
-                        <a href="https://orcid.org/0009-0003-1095-5855">0009-0003-1095-5855</a>
-                        <a href="https://github.com/HiP1">github.com/HiP1</a>
-                    </div>
-                </div>
-            </div>
-        </footer>
+        </div>
     </main>
 
-    <script>
-        // Theme: respect saved choice, else system preference
-        (function () {
-            var saved = null;
-            try { saved = localStorage.getItem('ip-theme'); } catch (e) {}
-            var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-            var theme = saved || (prefersDark ? 'dark' : 'light');
-            document.documentElement.setAttribute('data-theme', theme);
-        })();
+    <footer>
+        <div class="wrap">
+            <p>All work published under CC BY 4.0 and archived on Zenodo with DOIs.</p>
+            <p class="links"><a href="mailto:ivan.phan@gmail.com">ivan.phan@gmail.com</a> <a href="https://github.com/HiP1">github.com/HiP1</a> <a href="https://orcid.org/0009-0003-1095-5855">ORCID 0009-0003-1095-5855</a></p>
+        </div>
+    </footer>
 
-        document.addEventListener('DOMContentLoaded', function () {
-            var btn = document.getElementById('themeBtn');
-            var icon = document.getElementById('themeIcon');
-            function moonIcon() { return '<path d="M20 14.5A8 8 0 0 1 9.5 4 7 7 0 1 0 20 14.5Z"></path>'; }
-            function sunIcon() { return '<circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"></path>'; }
-            function sync() { icon.innerHTML = document.documentElement.getAttribute('data-theme') === 'dark' ? sunIcon() : moonIcon(); }
+    <script>
+        (function () {
+            var root = document.documentElement, btn = document.getElementById('themeBtn');
+            function sync() { btn.setAttribute('aria-pressed', String(root.getAttribute('data-theme') === 'dark')); }
             sync();
             btn.addEventListener('click', function () {
-                var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-                document.documentElement.setAttribute('data-theme', next);
+                var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                root.setAttribute('data-theme', next);
                 try { localStorage.setItem('ip-theme', next); } catch (e) {}
                 sync();
             });
 
-            // Topbar border on scroll
-            var topbar = document.getElementById('topbar');
-            var onScroll = function () { topbar.classList.toggle('scrolled', window.scrollY > 12); };
-            onScroll();
-            window.addEventListener('scroll', onScroll, { passive: true });
-
-            // Smooth anchor scrolling
-            document.querySelectorAll('a[href^="#"]').forEach(function (a) {
-                a.addEventListener('click', function (e) {
-                    var id = a.getAttribute('href');
-                    if (id.length < 2) return;
-                    var el = document.querySelector(id);
-                    if (!el) return;
-                    e.preventDefault();
-                    var y = el.getBoundingClientRect().top + window.scrollY - 70;
-                    window.scrollTo({ top: y, behavior: 'smooth' });
-                });
-            });
-        });
+            // On load, the curve starts on the diagonal and sags away from it, once
+            if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var gap = document.getElementById('gap'), labels = document.querySelectorAll('.l-gap, .l-out');
+            var from = [330, 140, 0], to = [500, 370, 330], start = null, ms = 1300;
+            function draw(k) {
+                var y = from.map(function (v, i) { return (v + (to[i] - v) * k).toFixed(1); });
+                gap.setAttribute('d', 'M0 540 C 210 ' + y[0] + ' 400 ' + y[1] + ' 540 ' + y[2] + ' L540 0 Z');
+                labels.forEach(function (l) { l.style.opacity = Math.max(0, (k - 0.8) * 5); });
+            }
+            function frame(t) {
+                if (start === null) start = t;
+                var p = Math.min(1, (t - start) / ms);
+                draw(1 - Math.pow(1 - p, 4));
+                if (p < 1) requestAnimationFrame(frame);
+            }
+            requestAnimationFrame(frame);
+        })();
     </script>
 </body>
 </html>
